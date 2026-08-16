@@ -1,0 +1,25 @@
+.text-sm {
+    font-size: 14px;
+}
+.py-12 {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.py-32 {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+@media (min-width: 992px) {
+  .py-lg-64 {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+}
+.ps-12 {
+    padding-left: 12px;
+}
+.pe-137 {
+    padding-right: 137px;
+}
